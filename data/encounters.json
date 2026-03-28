@@ -1,0 +1,50 @@
+{
+  "grasslands": [
+    ["dire_wolf"],
+    ["giant_rat", "giant_rat"],
+    ["feral_boar"],
+    ["venomous_viper", "giant_rat"],
+    ["dire_wolf", "giant_rat"],
+    ["venomous_viper", "venomous_viper"],
+    ["feral_boar", "giant_rat"],
+    ["dire_wolf", "dire_wolf"]
+  ],
+  "forest": [
+    ["shadow_panther"],
+    ["thunder_hawk"],
+    ["iron_bear"],
+    ["poison_toad", "poison_toad"],
+    ["shadow_panther", "poison_toad"],
+    ["thunder_hawk", "poison_toad"],
+    ["shadow_panther", "shadow_panther"],
+    ["iron_bear", "poison_toad"]
+  ],
+  "mountains": [
+    ["rock_golem"],
+    ["storm_drake"],
+    ["crystal_stag"],
+    ["fire_lizard", "fire_lizard"],
+    ["rock_golem", "fire_lizard"],
+    ["storm_drake", "crystal_stag"],
+    ["crystal_stag", "crystal_stag"],
+    ["fire_lizard", "rock_golem"]
+  ],
+  "dark_lands": [
+    ["black_knight_soldier"],
+    ["corrupted_wolf"],
+    ["nightmare_stallion"],
+    ["dark_mage", "black_knight_soldier"],
+    ["corrupted_wolf", "corrupted_wolf"],
+    ["black_knight_soldier", "black_knight_soldier"],
+    ["dark_mage", "dark_mage"],
+    ["nightmare_stallion", "dark_mage"]
+  ],
+  "subterra_passage": [
+    ["cave_crawler"],
+    ["pale_lurker", "pale_lurker"],
+    ["cave_crawler", "pale_lurker"],
+    ["cave_crawler", "cave_crawler"],
+    ["pale_lurker"],
+    ["cave_crawler", "pale_lurker", "pale_lurker"]
+  ]
+}
