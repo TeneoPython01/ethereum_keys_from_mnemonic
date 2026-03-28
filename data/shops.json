@@ -1,0 +1,22 @@
+{
+  "ashenvale_shop": {
+    "name": "Ashenvale General Store",
+    "sell_ratio": 0.5,
+    "items": ["potion", "antidote", "eye_drops", "echo_herb", "tent", "short_sword", "leather_armor", "buckler", "leather_cap"]
+  },
+  "ironhaven_shop": {
+    "name": "Ironhaven Armory",
+    "sell_ratio": 0.5,
+    "items": ["potion", "hi_potion", "ether", "antidote", "tent", "longsword", "chain_mail", "iron_shield", "iron_helm", "speed_boots", "silver_ring"]
+  },
+  "willowmere_shop": {
+    "name": "Willowmere Magic Shop",
+    "sell_ratio": 0.5,
+    "items": ["hi_potion", "ether", "hi_ether", "phoenix_down", "echo_herb", "bomb_fragment", "arctic_wind", "zeus_wrath", "smoke_bomb", "magic_pendant"]
+  },
+  "subterra_shop": {
+    "name": "Subterra Market",
+    "sell_ratio": 0.5,
+    "items": ["nano_potion", "plasma_grenade", "stasis_field", "elixir", "silver_blade", "silver_armor", "silver_shield", "silver_helm"]
+  }
+}

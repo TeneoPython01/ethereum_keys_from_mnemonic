@@ -1,0 +1,74 @@
+{
+  "npcs": {
+    "ashenvale_elder": {
+      "name": "Elder Thomas",
+      "dialogs": {
+        "default": ["Welcome to Ashenvale, young Knight.", "Strange beasts have been attacking our village lately.", "Please be careful if you venture outside."],
+        "after_wolf_alpha": ["You defeated that terrible beast!", "The village owes you a great debt.", "I fear something darker stirs in the north..."],
+        "after_lieutenant": ["You've pushed back the Black Knight's forces!", "There are rumors of a great army gathering in the Dark Lands.", "Be careful, brave Knight."]
+      }
+    },
+    "ashenvale_merchant": {
+      "name": "Merchant Sara",
+      "dialogs": {
+        "default": ["Welcome to my shop! I have supplies for adventurers."]
+      }
+    },
+    "ashenvale_innkeeper": {
+      "name": "Innkeeper Tom",
+      "dialogs": {
+        "default": ["Welcome to the Ashenvale Inn!", "A good rest will restore your strength.", "Will you rest here for 50 gold?"]
+      }
+    },
+    "ironhaven_blacksmith": {
+      "name": "Blacksmith Erik",
+      "dialogs": {
+        "default": ["Best weapons in the region, right here!", "If you're heading to the mountains, you'll need good steel."]
+      }
+    },
+    "ironhaven_innkeeper": {
+      "name": "Innkeeper Marta",
+      "dialogs": {
+        "default": ["Welcome to the Ironhaven Lodge!", "Rest costs 100 gold here."]
+      }
+    },
+    "willowmere_healer": {
+      "name": "Traveling Healer Lyra",
+      "dialogs": {
+        "default": ["Magic has returned to this world... and with it, great power.", "I've seen strange lights in the Stormcrag Mountains.", "A traveler once wrote about warm air from solid stone up there...", "The mountains breathe. I swear I felt warm air from solid stone."],
+        "after_subterra": ["So you found it... the city beneath the mountains.", "I always suspected. The world holds more secrets than we know."]
+      }
+    },
+    "willowmere_merchant": {
+      "name": "Merchant Dolph",
+      "dialogs": {
+        "default": ["I sell magical supplies. Rare goods for the discerning adventurer."]
+      }
+    },
+    "subterra_elder_marek": {
+      "name": "Elder Marek",
+      "dialogs": {
+        "default": ["Welcome, surface dweller. We rarely receive visitors.", "100 years ago, our ancestors fled underground when the pandemic struck.", "We have lived here ever since, safe from the surface's dangers.", "I must ask that you keep our existence secret for now.", "We are not yet ready to face the surface world."],
+        "met_already": ["Welcome back, Knight. Have you found what you were looking for?"]
+      }
+    },
+    "subterra_archivist_lena": {
+      "name": "Archivist Lena",
+      "dialogs": {
+        "default": ["This library holds records of everyone who ever lived in Subterra.", "60 years ago, two families left for the surface.", "One family's surname... it matches yours, doesn't it?", "Their old home is in the residential quarter to the east.", "Perhaps you'll find answers there."]
+      }
+    },
+    "subterra_merchant_dax": {
+      "name": "Merchant Dax",
+      "dialogs": {
+        "default": ["Welcome! We don't get many customers from the surface.", "I have items you won't find anywhere up there."]
+      }
+    },
+    "tutorial_npc": {
+      "name": "Village Guard",
+      "dialogs": {
+        "default": ["Press arrow keys or WASD to move.", "Press Z or ENTER to interact with NPCs and objects.", "Press ESC to open your menu.", "Good luck on your journey, Knight!"]
+      }
+    }
+  }
+}
