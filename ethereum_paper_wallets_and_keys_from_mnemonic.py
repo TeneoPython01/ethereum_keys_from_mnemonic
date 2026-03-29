@@ -72,7 +72,7 @@ def display_seed_data(mnemonic, tab_level):
     return 1
 
 def display_acct_ext_keys_from_path(deriv_path, acct, tab_level):
-    print(tab_level_str(tab_level) + ' o BIP32 Root Key      : \t', acct.get_master_xpriv())
+    print(tab_level_str(tab_level) + ' o BIP32 Root Key      : \t', acct.get_xpriv())
     print(tab_level_str(tab_level) + '')
     print(tab_level_str(tab_level) + ' o Purpose             : \t', path_str_to_list(deriv_path)[1].replace("'",' (hardened)'))
     print(tab_level_str(tab_level) + ' o Coin                : \t', path_str_to_list(deriv_path)[2].replace("'",' (hardened)'))
